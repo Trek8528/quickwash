@@ -1,0 +1,237 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Login — Quick Wash</title>
+
+  <link rel="stylesheet" href="login.css">
+</head>
+
+<body>
+
+  <main class="login-page">
+
+    <!-- LEFT SIDE -->
+    <section class="login-visual">
+
+      <div class="visual-overlay"></div>
+
+      <div class="visual-content">
+
+        <div class="logo">
+          <span class="logo-icon">🧺</span>
+          <span>Quick Wash</span>
+        </div>
+
+        <div class="visual-text">
+          <h1>
+            Fresh Clothes.<br>
+            Zero Hassle.
+          </h1>
+
+          <p>
+            Manage your laundry, track pickups,
+            and enjoy doorstep delivery — all from one place.
+          </p>
+        </div>
+
+        <div class="benefits">
+
+          <div class="benefit">
+            <span>✓</span>
+            <p>Doorstep pickup & delivery</p>
+          </div>
+
+          <div class="benefit">
+            <span>✓</span>
+            <p>Live order tracking</p>
+          </div>
+
+          <div class="benefit">
+            <span>✓</span>
+            <p>Fast 24-hour service</p>
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- RIGHT SIDE -->
+    <section class="login-section">
+
+      <div class="login-container">
+
+        <!-- Mobile Logo -->
+        <div class="mobile-logo">
+
+          <div class="logo">
+            <span class="logo-icon">🧺</span>
+            <span>Quick Wash</span>
+          </div>
+
+        </div>
+
+
+        <!-- HEADER -->
+        <div class="login-header">
+
+          <p class="eyebrow">
+            Welcome back
+          </p>
+
+          <h2>
+            Login to your account
+          </h2>
+
+          <p>
+            Enter your details to continue to Quick Wash.
+          </p>
+
+        </div>
+
+
+        <!-- LOGIN FORM -->
+        <form class="login-form" id="loginForm">
+
+          <div class="form-group">
+
+            <label for="email">
+              Email address
+            </label>
+
+            <input
+              type="email"
+              id="email"
+              placeholder="you@example.com"
+              autocomplete="email"
+              required
+            >
+
+          </div>
+
+
+          <div class="form-group">
+
+            <div class="password-label">
+
+              <label for="password">
+                Password
+              </label>
+
+              <a href="#" id="forgotPassword">
+                Forgot password?
+              </a>
+
+            </div>
+
+
+            <div class="password-wrapper">
+
+              <input
+                type="password"
+                id="password"
+                placeholder="Enter your password"
+                autocomplete="current-password"
+                required
+              >
+
+              <button
+                type="button"
+                class="show-password"
+                id="showPassword"
+                aria-label="Show password"
+              >
+                👁
+              </button>
+
+            </div>
+
+          </div>
+
+
+          <!-- REMEMBER ME -->
+          <div class="form-options">
+
+            <label class="remember">
+
+              <input
+                type="checkbox"
+                id="remember"
+              >
+
+              <span>Remember me</span>
+
+            </label>
+
+          </div>
+
+
+          <!-- LOGIN BUTTON -->
+          <button
+            type="submit"
+            class="login-btn"
+          >
+            Login
+          </button>
+
+
+          <!-- STATUS -->
+          <p
+            class="form-status"
+            id="formStatus"
+          ></p>
+
+        </form>
+
+
+        <!-- DIVIDER -->
+        <div class="divider">
+          <span>or</span>
+        </div>
+
+
+        <!-- GOOGLE LOGIN -->
+        <button
+          type="button"
+          class="google-btn"
+          id="googleLogin"
+        >
+          <span class="google-icon">G</span>
+          Continue with Google
+        </button>
+
+
+        <!-- SIGN UP -->
+        <p class="signup-text">
+
+          Don't have an account?
+
+          <a href="signup.html">
+            Create an account
+          </a>
+
+        </p>
+
+
+        <!-- BACK HOME -->
+        <a href="index.html" class="back-home">
+          ← Back to Quick Wash
+        </a>
+
+      </div>
+
+    </section>
+
+  </main>
+
+
+  <script src="login.js"></script>
+
+</body>
+</html>

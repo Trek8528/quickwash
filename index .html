@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Quick Wash — Laundry & Dry Cleaning</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="nav">
+  <div class="logo"><span class="logo-icon">🧺</span> Quick Wash</div>
+  <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">☰</button>
+  <nav class="links" id="navLinks">
+    <a href="#" class="active" data-section="home">Home</a>
+    <a href="#services" data-section="services">Services</a>
+    <a href="#pricing" data-section="pricing">Pricing</a>
+    <a href="#contact" data-section="contact">Book Now</a>
+  </nav>
+</header>
+
+<section class="hero" id="home">
+  <div class="hero-bg">
+    <img src="cover.jpeg">
+  </div>
+  <div class="container hero-content">
+    <h1>Fresh Clothes, Zero Hassle.</h1>
+    <p>Professional laundry and dry cleaning with doorstep pickup and a 24-hour delivery guarantee.</p>
+    <a href="#contact" class="btn-primary">Book Your Pickup Now</a>
+  </div>
+</section>
+
+<section class="why">
+  <div class="container">
+    <h2>Why Choose Quick Wash?</h2>
+    <p>We are solving the everyday laundry struggle. Say goodbye to unreliable service, delays, and lack of hygiene.</p>
+    <div class="why-grid">
+      <div class="why-item">
+        <div class="icon">🧼</div>
+        <h3>Ultimate Hygiene</h3>
+        <p>We guarantee a separate wash for every customer using standardized, eco-friendly detergents.</p>
+      </div>
+      <div class="why-item">
+        <div class="icon">📍</div>
+        <h3>Total Transparency</h3>
+        <p>Enjoy live tracking of your order from pickup to delivery.</p>
+      </div>
+      <div class="why-item">
+        <div class="icon">✅</div>
+        <h3>Risk-Free</h3>
+        <p>We offer a 100% refund policy for any inconvenience.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="fabric" id="services">
+  <div class="container">
+    <h2>Professional Fabric Care</h2>
+    <p>Whether you need everyday cleaning or special care, we have you covered:</p>
+    <div class="fabric-grid">
+      <div class="fabric-card">
+        <div class="thumb washfold">
+          <img src="washnfold.jpeg">
+        </div>
+        <div class="body">
+          <h3>Wash & Fold</h3>
+          <p>Perfect for your daily garments. Freshly washed, neatly folded, and ready for your closet.</p>
+        </div>
+      </div>
+      <div class="fabric-card">
+        <div class="thumb ironing">
+          <img src="ironing.jpeg">
+        </div>
+        <div class="body">
+          <h3>Ironing</h3>
+          <p>Crisp, wrinkle-free finishing for your shirts, trousers, and delicate wear.</p>
+        </div>
+      </div>
+      <div class="fabric-card">
+        <div class="thumb drycleaning">
+          <img src="drycleaning.jpeg">
+        </div>
+        <div class="body">
+          <h3>Dry Cleaning</h3>
+          <p>Premium chemical-safe cleaning for your suits, dresses, and heavy fabrics.</p>
+        </div>
+      </div>
+      <div class="fabric-card">
+        <div class="thumb bulk">
+          <img src="b2bandbulk.jpeg">
+        </div>
+        <div class="body">
+          <h3>B2B & Bulk Orders</h3>
+          <p>We also partner with local businesses for reliable, large-scale laundry solutions.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="pricing" id="pricing">
+  <div class="container">
+    <div class="eyebrow">Pricing & Plans</div>
+    <h2>Flexible Options for Every Need</h2>
+    <p>Choose the model that fits your lifestyle. We accept both cash and online payments.</p>
+    <div class="plans">
+      <div class="plan" data-plan="pay-per-order">
+        <h3>Pay-Per-Order</h3>
+        <p>Ideal for occasional needs. Pay only for what you wash.</p>
+        <button class="btn-select">Select Plan</button>
+      </div>
+      <div class="plan" data-plan="premium">
+        <h3>Premium Plans</h3>
+        <p>Fast-tracked processing with our premium add-on services for delicate garments.</p>
+        <button class="btn-select">Select Plan</button>
+      </div>
+      <div class="plan featured" data-plan="monthly">
+        <div class="badge">'Best Value'</div>
+        <h3>Monthly Subscriptions</h3>
+        <p>Our best value! Set up weekly doorstep pickups at a discounted flat rate.</p>
+        <button class="btn-select">Select Plan</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="container">
+    <div class="eyebrow">Contact & Booking</div>
+    <h2>Ready for a Quick Wash?</h2>
+    <p>Experience the ultimate digital convenience through our Web/Mobile App.</p>
+
+    <form class="booking-form" id="bookingForm">
+      <div class="form-row">
+        <input type="text" id="name" placeholder="Your name" required>
+        <input type="tel" id="phone" placeholder="Phone number" required>
+      </div>
+      <div class="form-row">
+        <input type="date" id="pickupDate" required>
+        <select id="service" required>
+          <option value="" disabled selected>Select a service</option>
+          <option value="wash-fold">Wash & Fold</option>
+          <option value="ironing">Ironing</option>
+          <option value="dry-cleaning">Dry Cleaning</option>
+          <option value="bulk">B2B & Bulk Orders</option>
+        </select>
+      </div>
+      <button type="submit" class="btn-dark full">Book Pickup</button>
+      <p class="form-status" id="formStatus"></p>
+    </form>
+
+    <div class="contact-actions">
+      <button class="btn-outline" id="downloadAppBtn">Download Our App</button>
+    </div>
+    <div class="support-line">
+      <span>✉️</span> Have questions? Reach out to us at hello@quickwash.com
+    </div>
+  </div>
+</section>
+
+<footer>
+  <span>© <span id="year"></span> Quick Wash. All rights reserved.</span>
+  <span>quick links</span>
+</footer>
+
+<div class="toast" id="toast"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
